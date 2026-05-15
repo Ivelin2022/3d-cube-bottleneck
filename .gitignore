@@ -1,0 +1,55 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Datasets (large, downloaded separately)
+data/
+cicids2017_data/
+unsw_nb15_data/
+*.csv
+
+# Model checkpoints and run artefacts
+*.pt
+*.pth
+*.ckpt
+runs/
+results/run_*/
+*_results/
+checkpoints/
+
+# Logs
+*.log
+*.out
+
+# LaTeX build artefacts (if you build the paper here)
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc

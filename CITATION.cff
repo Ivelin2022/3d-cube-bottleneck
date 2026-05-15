@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Cube Bottleneck Method"
+authors:
+  - family-names: "Likov"
+    given-names: "Ivelin"
+abstract: >-
+  Reference implementation of the cube bottleneck method:
+  a 4 x 4 x 4 spatial bottleneck inserted between a convolutional encoder
+  and a classifier head, used to detect per-sample difficulty through
+  PCA on the bottleneck activations.
+keywords:
+  - neural networks
+  - compression
+  - sample difficulty
+  - PCA
+  - intrusion detection
+license: MIT
+version: "1.0.0"
+date-released: "2026-04-26"
+preferred-citation:
+  type: generic
+  authors:
+    - family-names: "Likov"
+      given-names: "Ivelin"
+  title: "Compression as an Analytical Instrument: Detecting Sample Difficulty through Cube-Shaped Bottlenecks"
+  year: 2026
